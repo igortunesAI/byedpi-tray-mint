@@ -12,7 +12,7 @@
 1. Скачайте бинарный файл `ciadpi` (или `ciadpi-x86_64`) из [официальных релизов ByeDPI](https://github.com) и положите его в папку с проектом (или в `/usr/local/bin/`).
 2. Клонируйте репозиторий и запустите установщик:
 ```bash
-git clone https://github.com
+git clone https://github.com/igortunesAI/byedpi-tray-mint
 cd byedpi-tray-mint
 chmod +x install.sh
 ./install.sh
